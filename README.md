@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F7FF&center=true&vCenter=true&width=520&lines=Hey+there%2C+I'm+Mahmoud!;Backend+%26+Data+Engineering;Java+%2B+Spring+Boot;Building+systems+that+don't+break)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F7FF&center=true&vCenter=true&width=520&lines=Hey+there%2C+I'm+Mahmoud!;Backend+%26+Data+Engineering;Java+%2B+Spring+Boot)](https://git.io/typing-svg)
 
 # Mahmoud Elkadeem
 
