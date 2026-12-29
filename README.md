@@ -107,7 +107,7 @@
 ## 📜 Certificates & Courses
 
 - C Programming — Udemy
-- C++ Programming — Udemy
+- C++ Programming — Frank Mitropoulos, Udemy
 - Java Masterclass — Tim Buchalka, Udemy
 - Mastering Data Structures & Algorithms using C and C++ — Abdul Bari, Udemy
 
